@@ -1,0 +1,10 @@
+title       = "cs50"
+baseURL     = "https://cs50-cli.tamnd.com/"
+description = "Browse Harvard CS50 course content"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/cs50-cli"
